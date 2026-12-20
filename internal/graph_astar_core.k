@@ -1,4 +1,4 @@
-namespace core;
+namespace graph_astar_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace graph_astar;
 
 import std;
-import .internal.core;
+import .internal.graph_astar_core;
 
 struct AstarResult {
     ok:       bool = false,
@@ -21,7 +21,7 @@ fn search_path(w: const i64[:], h: const i64[:], n: i64, src: i64, dst: i64) -> 
     if n <= 0 || n > 8 || w.len < 64 || h.len < n || src < 0 || src >= n || dst < 0 || dst >= n {
         return AstarResult { ok: false, rc: 1, found: false, cost: -1, expanded: 0 };
     }
-    if !core::valid_heur(h, n) {
+    if !graph_astar_core::valid_heur(h, n) {
         return AstarResult { ok: false, rc: 2, found: false, cost: -1, expanded: 0 };
     }
     let inf: i64 = 1000000;
