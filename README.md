@@ -1,6 +1,6 @@
 # k-graph-astar
 
-K0766 · 启发式寻路 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0766 · 启发式寻路 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 A* 启发式最优寻路器，按 f(u)=g(u)+h(u) 优先展开节点并验证非负启发值与节点合法性。
 
@@ -11,7 +11,7 @@ A* 启发式最优寻路器，按 f(u)=g(u)+h(u) 优先展开节点并验证非�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import graph_astar;`：
 
 ```sh
-k add kense-labs/k-graph-astar --version "^0.1.0"
+k add kense-labs/k-graph-astar --version "^0.1.1"
 k lock
 k audit
 ```
