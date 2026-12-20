@@ -12,5 +12,11 @@ fn main() {
     let bad = graph_astar::search_path(w[..], bad_h[..], 3, 0, 2);
     assert(!bad.ok && bad.rc == 2);
     assert(graph_astar::astar_diagnostic(bad.rc) == "negative heuristic estimate rejected");
+    // edge coverage
+    let e_oob = graph_astar::search_path(w[..], h[..], 0, 0, 0);
+    assert(!e_oob.ok && e_oob.rc == 1 && graph_astar::astar_diagnostic(e_oob.rc) == "source or target vertex out of bounds");
+    var w_disc: i64[64] = [0; 64];
+    let r_none = graph_astar::search_path(w_disc[..], h[..], 3, 0, 2);
+    assert(r_none.ok && !r_none.found && r_none.cost == -1);
     print("E2E OK");
 }

@@ -1,6 +1,6 @@
 package {
     name = "graph_astar"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0766 K 启发式寻路 (数据与存储 / 图与路径)"
